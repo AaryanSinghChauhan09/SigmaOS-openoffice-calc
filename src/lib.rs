@@ -14,7 +14,11 @@ pub struct CalcGrid {
 
 impl CalcGrid {
     pub fn new(rows: usize, cols: usize) -> Self {
-        Self { rows, cols, cells: vec![CellValue::Empty; rows * cols] }
+        Self {
+            rows,
+            cols,
+            cells: vec![CellValue::Empty; rows * cols],
+        }
     }
 
     pub fn set_cell(&mut self, row: usize, col: usize, val: CellValue) {
