@@ -3,7 +3,6 @@ name = "sigmaos_openoffice_calc"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS openoffice-calc component"
 description = "OpenOffice Calc calculation engine, formula evaluator, and tabular cell grid"
 
 [lib]
