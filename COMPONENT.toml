@@ -17,6 +17,6 @@ next_milestone = "Ecosystem integration"
 
 [consolidation]
 status = "consolidated"
-into = "SigmaOS-libreoffice-calc"
+into = "SigmaOS-office"
 date = "2026-12-07"
 note = "Thin scaffold/placeholder consolidated into SigmaOS-libreoffice-calc (working implementation); repo archived (reversible via unarchive)."
