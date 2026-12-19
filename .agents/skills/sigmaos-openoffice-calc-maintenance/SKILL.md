@@ -1,6 +1,6 @@
 ---
 name: sigmaos-openoffice-calc-maintenance
-description: Maintain SigmaOS-openoffice-calc (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-openoffice-calc (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-openoffice-calc Maintenance & Parity Skill
