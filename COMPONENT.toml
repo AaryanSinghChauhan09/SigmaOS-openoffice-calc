@@ -3,7 +3,7 @@ name = "SigmaOS-openoffice-calc"
 tier = 3
 stability = "stable"
 language = "rust"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Consolidated into SigmaOS-office (thin scaffold/placeholder; stub removal 2026-12-07)"
 upstream = []
 
 [contract]

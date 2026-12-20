@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Consolidated into SigmaOS-office (thin scaffold/placeholder; stub removal 2026-12-07).
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-openoffice-calc` · Version `0.1.0` · Kind `office` · Category `Office`
 - **Declared Maturity:** `Production` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
