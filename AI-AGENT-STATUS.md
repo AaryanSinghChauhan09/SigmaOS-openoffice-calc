@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-openoffice-calc
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Consolidated into SigmaOS-office (thin scaffold/placeholder; stub removal 2026-12-07)
 - **Implementation:** Rust crate — 2 source file(s), ~493 LOC
 - **Language:** rust · **Maturity:** Production
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: fix AGENTS.md title component name (2026-12-20)
+- **Last commit:** docs: replace placeholder descriptions with real component descriptions (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
