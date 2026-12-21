@@ -1,10 +1,10 @@
 # SigmaOS-openoffice-calc
 
-No GitHub description is set; component scope remains unclassified
+Scaffold stub — consolidated into SigmaOS-office
 
 ## Overview
 
-`SigmaOS-openoffice-calc` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-openoffice-calc` — Scaffold stub — consolidated into SigmaOS-office. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
