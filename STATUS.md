@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Consolidated into SigmaOS-office (thin scaffold/placeholder; stub removal 2026-12-07).
+- **Description:** Scaffold stub — consolidated into SigmaOS-office
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-openoffice-calc` · Version `0.1.0` · Kind `office` · Category `Office`
 - **Declared Maturity:** `Production` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
