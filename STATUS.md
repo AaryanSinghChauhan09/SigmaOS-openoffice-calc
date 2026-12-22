@@ -18,7 +18,7 @@
 
 ## 2. Connection Status (SigmaOS Fleet Interconnectivity)
 
-- **Provides:** `openoffice-calc-engine`, `formula-evaluator`
+- **Provides:** openoffice-calc-engine, formula-evaluator
 - **Consolidation / Suite Status:** Consolidated into suite `office` (`SigmaOS-office`)
 - **Fleet Control Plane (`SigmaOS`):** `tools-sigmaos.sh` Present · `AGENTS.md` Present · `COMPONENTS.toml` Registered
 - **GitHub Wiki Staging (`wiki/`):** Present (WARNING: contains unreplaced `$comp` placeholder)
