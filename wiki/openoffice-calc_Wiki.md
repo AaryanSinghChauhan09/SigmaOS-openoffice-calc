@@ -4,7 +4,7 @@ Scaffold stub — consolidated into SigmaOS-office
 
 ## Component contract
 
-- **Provides:** openoffice-calc-engine, formula-evaluator
+- **Provides:** `openoffice-calc-engine`, `formula-evaluator`
 - **Maturity:** Production
 - **Language:** rust
 
